@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petube – Terms of Service</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --coral: #FF6B6B;
+      --coral-light: #FFE8E8;
+      --coral-dark: #E55555;
+      --dark: #1A1A1A;
+      --gray: #666;
+      --light-gray: #F5F5F5;
+      --border: #F0F0F0;
+      --white: #FFFFFF;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #FAFAFA;
+      color: var(--dark);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      font-family: 'Fraunces', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--coral);
+    }
+
+    .badge {
+      background: var(--coral-light);
+      color: var(--coral);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 20px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #A29BFE 0%, #6C5CE7 100%);
+      padding: 64px 24px;
+      text-align: center;
+      color: white;
+    }
+
+    .hero-icon {
+      font-size: 48px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-family: 'Fraunces', serif;
+      font-size: 42px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      opacity: 0.9;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .effective-date {
+      margin-top: 20px;
+      font-size: 13px;
+      opacity: 0.8;
+      font-weight: 500;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    .toc {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 40px;
+    }
+
+    .toc h2 {
+      font-family: 'Fraunces', serif;
+      font-size: 18px;
+      margin-bottom: 16px;
+    }
+
+    .toc ol { padding-left: 20px; }
+    .toc li { margin-bottom: 8px; }
+    .toc a {
+      color: #A29BFE;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 14px;
+    }
+    .toc a:hover { text-decoration: underline; }
+
+    .section {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 20px;
+    }
+
+    .section-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      background: #EDE9FE;
+      color: #6C5CE7;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .section h2 {
+      font-family: 'Fraunces', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 16px;
+    }
+
+    .section p {
+      color: var(--gray);
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    .section p:last-child { margin-bottom: 0; }
+
+    .section ul, .section ol {
+      padding-left: 20px;
+      color: var(--gray);
+      font-size: 15px;
+    }
+
+    .section li { margin-bottom: 8px; }
+
+    .highlight-box {
+      background: #EDE9FE;
+      border-left: 4px solid #6C5CE7;
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+
+    .highlight-box p {
+      color: var(--dark) !important;
+      font-weight: 500;
+    }
+
+    .warning-box {
+      background: #FFF3CD;
+      border-left: 4px solid #FFC107;
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+
+    .warning-box p {
+      color: var(--dark) !important;
+      font-weight: 500;
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, #A29BFE 0%, #6C5CE7 100%);
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+      color: white;
+      margin-top: 40px;
+    }
+
+    .contact-box h2 {
+      font-family: 'Fraunces', serif;
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .contact-box p {
+      opacity: 0.9;
+      margin-bottom: 16px;
+    }
+
+    .contact-box a {
+      display: inline-block;
+      background: white;
+      color: #6C5CE7;
+      padding: 12px 28px;
+      border-radius: 25px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 24px;
+      color: #999;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <span class="logo">🐾 Petube</span>
+    <span class="badge">Terms of Service</span>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-icon">📋</div>
+  <h1>Terms of Service</h1>
+  <p>By using Petube, you agree to these terms. Please read them carefully.</p>
+  <div class="effective-date">Effective Date: April 3, 2026 · Last Updated: April 3, 2026</div>
+</div>
+
+<div class="container">
+
+  <div class="toc">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#acceptance">Acceptance of Terms</a></li>
+      <li><a href="#eligibility">Eligibility</a></li>
+      <li><a href="#account">Account Responsibilities</a></li>
+      <li><a href="#content">Content Guidelines</a></li>
+      <li><a href="#ownership">Content Ownership & License</a></li>
+      <li><a href="#prohibited">Prohibited Activities</a></li>
+      <li><a href="#moderation">Content Moderation</a></li>
+      <li><a href="#termination">Account Termination</a></li>
+      <li><a href="#disclaimer">Disclaimer of Warranties</a></li>
+      <li><a href="#changes">Changes to Terms</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <div class="section" id="acceptance">
+    <div class="section-number">1</div>
+    <h2>Acceptance of Terms</h2>
+    <p>Welcome to Petube! By downloading, accessing, or using the Petube mobile application ("App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use the App.</p>
+    <p>These Terms constitute a legally binding agreement between you and Petube. Please read them carefully before using our services.</p>
+  </div>
+
+  <div class="section" id="eligibility">
+    <div class="section-number">2</div>
+    <h2>Eligibility</h2>
+    <p>To use Petube, you must:</p>
+    <ul>
+      <li>Be at least 13 years of age.</li>
+      <li>Users between 13 and 18 must have parental or guardian consent.</li>
+      <li>Have the legal capacity to enter into a binding agreement.</li>
+      <li>Not be prohibited from using the service under applicable laws.</li>
+    </ul>
+    <div class="warning-box">
+      <p>⚠️ By creating an account, you confirm that you meet these eligibility requirements.</p>
+    </div>
+  </div>
+
+  <div class="section" id="account">
+    <div class="section-number">3</div>
+    <h2>Account Responsibilities</h2>
+    <p>When you create a Petube account, you are responsible for:</p>
+    <ul>
+      <li>Providing accurate and truthful information during registration.</li>
+      <li>Maintaining the confidentiality of your password and account credentials.</li>
+      <li>All activities that occur under your account.</li>
+      <li>Notifying us immediately of any unauthorized use of your account.</li>
+      <li>Keeping your contact information up to date.</li>
+    </ul>
+    <p>You may not share your account with others or create multiple accounts for the purpose of evading bans or restrictions.</p>
+  </div>
+
+  <div class="section" id="content">
+    <div class="section-number">4</div>
+    <h2>Content Guidelines</h2>
+    <p>Petube is a family-friendly pet video sharing platform. All content must:</p>
+    <ul>
+      <li>Feature pets or animals as the primary subject.</li>
+      <li>Be appropriate for all ages.</li>
+      <li>Be videos you own or have the right to share.</li>
+      <li>Be no longer than 1 minute in duration.</li>
+      <li>Comply with all applicable laws and regulations.</li>
+    </ul>
+    <div class="warning-box">
+      <p>❌ The following content is strictly prohibited: violence, cruelty to animals, sexual content, hate speech, harassment, spam, misleading content, or content unrelated to pets.</p>
+    </div>
+  </div>
+
+  <div class="section" id="ownership">
+    <div class="section-number">5</div>
+    <h2>Content Ownership & License</h2>
+    <p>You retain full ownership of the content you upload to Petube. By uploading content, you grant Petube a non-exclusive, royalty-free, worldwide license to:</p>
+    <ul>
+      <li>Store, display, and stream your content within the Petube platform.</li>
+      <li>Create thumbnails and preview images from your videos.</li>
+      <li>Use your content to provide and improve our services.</li>
+    </ul>
+    <p>This license ends when you delete your content or close your account. You represent and warrant that you have all necessary rights to grant this license.</p>
+    <div class="highlight-box">
+      <p>🎥 We will never sell or license your content to third parties for commercial purposes without your explicit consent.</p>
+    </div>
+  </div>
+
+  <div class="section" id="prohibited">
+    <div class="section-number">6</div>
+    <h2>Prohibited Activities</h2>
+    <p>You agree not to engage in any of the following:</p>
+    <ul>
+      <li>Uploading content that violates any laws or third-party rights.</li>
+      <li>Harassing, bullying, or threatening other users.</li>
+      <li>Attempting to hack, reverse-engineer, or disrupt the platform.</li>
+      <li>Using automated tools to scrape, crawl, or interact with the platform.</li>
+      <li>Creating fake accounts or impersonating others.</li>
+      <li>Uploading malware or malicious code.</li>
+      <li>Attempting to circumvent our content moderation systems.</li>
+      <li>Using Petube for commercial advertising without authorization.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="moderation">
+    <div class="section-number">7</div>
+    <h2>Content Moderation</h2>
+    <p>Petube uses a combination of AI-powered moderation (powered by Anthropic Claude) and human review to keep our platform safe and family-friendly.</p>
+    <ul>
+      <li>Video titles and descriptions are automatically reviewed before upload.</li>
+      <li>Content that violates our guidelines will be rejected or removed.</li>
+      <li>Repeated violations may result in account suspension or termination.</li>
+      <li>You may appeal content removal decisions by contacting us.</li>
+    </ul>
+    <p>We reserve the right to remove any content at our discretion that we believe violates these Terms or is otherwise harmful to the community.</p>
+  </div>
+
+  <div class="section" id="termination">
+    <div class="section-number">8</div>
+    <h2>Account Termination</h2>
+    <p>We reserve the right to suspend or terminate your account if you:</p>
+    <ul>
+      <li>Violate these Terms of Service.</li>
+      <li>Upload prohibited content.</li>
+      <li>Engage in abusive behavior toward other users.</li>
+      <li>Attempt to manipulate or abuse the platform.</li>
+    </ul>
+    <p>You may also delete your own account at any time through the app settings. Upon account deletion, your content and personal data will be removed in accordance with our Privacy Policy.</p>
+  </div>
+
+  <div class="section" id="disclaimer">
+    <div class="section-number">9</div>
+    <h2>Disclaimer of Warranties</h2>
+    <p>Petube is provided "as is" without warranties of any kind. We do not guarantee that:</p>
+    <ul>
+      <li>The service will be uninterrupted or error-free.</li>
+      <li>All content on the platform is accurate or appropriate.</li>
+      <li>The service will meet your specific requirements.</li>
+    </ul>
+    <p>To the maximum extent permitted by law, Petube disclaims all warranties, express or implied, including but not limited to implied warranties of merchantability and fitness for a particular purpose.</p>
+  </div>
+
+  <div class="section" id="changes">
+    <div class="section-number">10</div>
+    <h2>Changes to Terms</h2>
+    <p>We may update these Terms from time to time to reflect changes in our services or applicable laws. When we make significant changes, we will notify you through the app or via email at least 30 days before they take effect.</p>
+    <p>Your continued use of Petube after the effective date of updated Terms constitutes your acceptance of the changes.</p>
+  </div>
+
+  <div class="contact-box" id="contact">
+    <h2>Questions? 🐾</h2>
+    <p>If you have any questions about these Terms of Service, please reach out to us.</p>
+    <a href="mailto:legal@petube.app">legal@petube.app</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Petube. All rights reserved. · <a href="privacy-policy.html" style="color: #A29BFE;">Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>

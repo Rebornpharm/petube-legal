@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petube – Privacy Policy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --coral: #FF6B6B;
+      --coral-light: #FFE8E8;
+      --coral-dark: #E55555;
+      --dark: #1A1A1A;
+      --gray: #666;
+      --light-gray: #F5F5F5;
+      --border: #F0F0F0;
+      --white: #FFFFFF;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #FAFAFA;
+      color: var(--dark);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      font-family: 'Fraunces', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--coral);
+    }
+
+    .badge {
+      background: var(--coral-light);
+      color: var(--coral);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 20px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--coral) 0%, #FF8E8E 100%);
+      padding: 64px 24px;
+      text-align: center;
+      color: white;
+    }
+
+    .hero-paw {
+      font-size: 48px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-family: 'Fraunces', serif;
+      font-size: 42px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      opacity: 0.9;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .effective-date {
+      margin-top: 20px;
+      font-size: 13px;
+      opacity: 0.8;
+      font-weight: 500;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    .toc {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 40px;
+    }
+
+    .toc h2 {
+      font-family: 'Fraunces', serif;
+      font-size: 18px;
+      margin-bottom: 16px;
+      color: var(--dark);
+    }
+
+    .toc ol {
+      padding-left: 20px;
+    }
+
+    .toc li {
+      margin-bottom: 8px;
+    }
+
+    .toc a {
+      color: var(--coral);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 14px;
+    }
+
+    .toc a:hover { text-decoration: underline; }
+
+    .section {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 20px;
+    }
+
+    .section-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      background: var(--coral-light);
+      color: var(--coral);
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .section h2 {
+      font-family: 'Fraunces', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 16px;
+    }
+
+    .section p {
+      color: var(--gray);
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    .section p:last-child { margin-bottom: 0; }
+
+    .section ul, .section ol {
+      padding-left: 20px;
+      color: var(--gray);
+      font-size: 15px;
+    }
+
+    .section li {
+      margin-bottom: 8px;
+    }
+
+    .highlight-box {
+      background: var(--coral-light);
+      border-left: 4px solid var(--coral);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+
+    .highlight-box p {
+      color: var(--dark) !important;
+      font-weight: 500;
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, var(--coral) 0%, #FF8E8E 100%);
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+      color: white;
+      margin-top: 40px;
+    }
+
+    .contact-box h2 {
+      font-family: 'Fraunces', serif;
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .contact-box p {
+      opacity: 0.9;
+      margin-bottom: 16px;
+    }
+
+    .contact-box a {
+      display: inline-block;
+      background: white;
+      color: var(--coral);
+      padding: 12px 28px;
+      border-radius: 25px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 24px;
+      color: #999;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <span class="logo">🐾 Petube</span>
+    <span class="badge">Privacy Policy</span>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-paw">🔒</div>
+  <h1>Privacy Policy</h1>
+  <p>We care about your privacy. Here's exactly how we handle your data — in plain English.</p>
+  <div class="effective-date">Effective Date: April 3, 2026 · Last Updated: April 3, 2026</div>
+</div>
+
+<div class="container">
+
+  <div class="toc">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#information">Information We Collect</a></li>
+      <li><a href="#usage">How We Use Your Information</a></li>
+      <li><a href="#storage">Data Storage & Security</a></li>
+      <li><a href="#third-party">Third-Party Services</a></li>
+      <li><a href="#content">User Content & Videos</a></li>
+      <li><a href="#rights">Your Rights</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <div class="section" id="information">
+    <div class="section-number">1</div>
+    <h2>Information We Collect</h2>
+    <p>When you use Petube, we collect the following types of information:</p>
+    <ul>
+      <li><strong>Account Information:</strong> Email address, username, and password (encrypted) when you create an account.</li>
+      <li><strong>Profile Information:</strong> Optional profile picture and bio that you choose to provide.</li>
+      <li><strong>Content:</strong> Videos you upload, titles, descriptions, comments, and likes.</li>
+      <li><strong>Usage Data:</strong> Information about how you interact with the app, including views, searches, and interactions.</li>
+      <li><strong>Device Information:</strong> Device type and operating system for app compatibility purposes.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="usage">
+    <div class="section-number">2</div>
+    <h2>How We Use Your Information</h2>
+    <p>We use your information to:</p>
+    <ul>
+      <li>Provide, maintain, and improve the Petube service.</li>
+      <li>Enable you to upload, share, and discover pet videos.</li>
+      <li>Process and display your content to other users.</li>
+      <li>Send you important service-related notifications.</li>
+      <li>Moderate content using AI to keep the platform family-friendly.</li>
+      <li>Detect and prevent fraud, abuse, and violations of our Terms of Service.</li>
+    </ul>
+    <div class="highlight-box">
+      <p>🛡️ We do NOT sell your personal data to third parties. We do NOT use your data for advertising purposes.</p>
+    </div>
+  </div>
+
+  <div class="section" id="storage">
+    <div class="section-number">3</div>
+    <h2>Data Storage & Security</h2>
+    <p>Your data is stored securely using industry-standard practices:</p>
+    <ul>
+      <li><strong>Database:</strong> User accounts, profiles, likes, comments, and follows are stored on Supabase (PostgreSQL), a secure cloud database platform.</li>
+      <li><strong>Videos:</strong> Video files are stored and served via Mux, a professional video infrastructure provider.</li>
+      <li><strong>Encryption:</strong> All data is transmitted using HTTPS/TLS encryption. Passwords are hashed and never stored in plain text.</li>
+      <li><strong>Access Control:</strong> Row-level security policies ensure users can only access data they're authorized to see.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="third-party">
+    <div class="section-number">4</div>
+    <h2>Third-Party Services</h2>
+    <p>Petube uses the following third-party services to operate:</p>
+    <ul>
+      <li><strong>Supabase</strong> — Database and authentication. <a href="https://supabase.com/privacy" style="color: var(--coral);">Privacy Policy</a></li>
+      <li><strong>Mux</strong> — Video hosting and streaming. <a href="https://mux.com/privacy" style="color: var(--coral);">Privacy Policy</a></li>
+      <li><strong>Anthropic Claude</strong> — AI content moderation to filter inappropriate content.</li>
+      <li><strong>Railway</strong> — Backend server hosting.</li>
+    </ul>
+    <p>Each of these services has their own privacy policies and data handling practices.</p>
+  </div>
+
+  <div class="section" id="content">
+    <div class="section-number">5</div>
+    <h2>User Content & Videos</h2>
+    <p>When you upload a video to Petube:</p>
+    <ul>
+      <li>Your video is processed and stored on Mux's servers.</li>
+      <li>The title and description are reviewed by AI to ensure they meet our community guidelines.</li>
+      <li>Your video becomes publicly visible to all Petube users once processed.</li>
+      <li>You retain ownership of your content. By uploading, you grant Petube a license to display your content within the app.</li>
+      <li>You can delete your videos at any time from your profile.</li>
+    </ul>
+  </div>
+
+  <div class="section" id="rights">
+    <div class="section-number">6</div>
+    <h2>Your Rights</h2>
+    <p>You have the following rights regarding your data:</p>
+    <ul>
+      <li><strong>Access:</strong> Request a copy of the personal data we hold about you.</li>
+      <li><strong>Correction:</strong> Update or correct your personal information through your profile settings.</li>
+      <li><strong>Deletion:</strong> Request deletion of your account and all associated data.</li>
+      <li><strong>Portability:</strong> Request an export of your data in a machine-readable format.</li>
+      <li><strong>Opt-out:</strong> You may delete your account at any time through the app settings.</li>
+    </ul>
+    <div class="highlight-box">
+      <p>To exercise any of these rights, please contact us at the email below. We will respond within 30 days.</p>
+    </div>
+  </div>
+
+  <div class="section" id="children">
+    <div class="section-number">7</div>
+    <h2>Children's Privacy</h2>
+    <p>Petube is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information, please contact us immediately and we will delete that information.</p>
+    <p>Users between 13 and 18 should use Petube only with parental consent.</p>
+  </div>
+
+  <div class="section" id="changes">
+    <div class="section-number">8</div>
+    <h2>Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we make significant changes, we will notify you through the app or via email. Your continued use of Petube after changes are posted constitutes your acceptance of the updated policy.</p>
+    <p>We encourage you to review this policy periodically.</p>
+  </div>
+
+  <div class="contact-box" id="contact">
+    <h2>Contact Us 🐾</h2>
+    <p>Have questions about your privacy or want to exercise your data rights?</p>
+    <a href="mailto:privacy@petube.app">privacy@petube.app</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Petube. All rights reserved. · <a href="terms.html" style="color: var(--coral);">Terms of Service</a></p>
+</footer>
+
+</body>
+</html>
